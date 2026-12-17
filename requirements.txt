@@ -1,0 +1,12 @@
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4        # HistGradientBoosting(max_features, class_weight) need >=1.4
+torch>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+tabulate>=0.9
+ipython>=8.0
+jupyter>=1.0
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.29

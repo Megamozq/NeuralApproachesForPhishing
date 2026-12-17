@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+# large / re-creatable artefacts
+data/*.csv
+data/*.pkl
+notebooks/_part1.py
+notebooks/_part2.py
