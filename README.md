@@ -2,7 +2,7 @@
 
 **Authors:** Nurali Yersakanov (ID 241410), Malika Zhazybekova (ID 242446) · Assignment section #1
 
-Astana IT University · Deep Learning in Cybersecurity (2026–2027) · 1st attestation, 25 pts.
+Astana IT University · Deep Learning in Cybersecurity
 
 Leakage-free pipeline → Logistic Regression & HistGradientBoosting baselines → PyTorch residual MLP →
 3-seed benchmark, regime-shift stress test and error analysis, on the public **Phishing Site URLs** corpus
@@ -50,10 +50,6 @@ Feature extraction adds ≈ 68 ms per 1,000 URLs for every model. MLP vs HGB is 
 **Shift (locked thresholds):** unseen-TLD slice PR-AUC change: HGB −0.0001, MLP −0.0176, LR −0.116; FPR jumps from ≈2.6 % to 22 % (MLP) / 28 % (HGB) / 46 % (LR).
 The decoy-suffix perturbation did *not* act as evasion (recall rose for tree/MLP) — reported as a limitation. Full discussion and the three error cases are in notebook section D.5.
 
-## Generative AI disclosure
-Generative AI (Claude, Anthropic) was used as an assistant for: code scaffolding, notebook structure, drafting the analysis text,
-adding code comments and typesetting the PDF report. All numbers in the report are taken from the executed notebook
-(`results/`, `figures/`); the authors are responsible for the submitted work and can explain every step (see `DEFENCE_NOTES.md`).
 
 ## Data & citations
 Phishing Site URLs dataset (Kaggle, `taruntiwarihp/phishing-site-urls`; mirrored on GitHub `gawns/Phising-Sites-URL-CSV-Data-Science`). Offline static CSV only.
