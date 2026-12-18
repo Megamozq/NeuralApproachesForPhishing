@@ -1,0 +1,4 @@
+,Test PR-AUC
+"HGB, RANDOM row split (leaky)",0.9336888806856468
+"HGB, DOMAIN-grouped split (ours)",0.9238279087901471
+TLD-only target-encoding (source-bias shortcut),0.5152893533159577

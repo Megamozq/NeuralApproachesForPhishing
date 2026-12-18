@@ -1,0 +1,10 @@
+column,decision
+URL,drop (identifier)
+Label,target
+host,drop -> group key
+reg_domain,drop -> group key
+tld,drop -> shift key
+art_has_scheme,drop (artefact)
+art_starts_www,drop (artefact)
+art_ends_slash,drop (artefact)
+art_has_path,drop (artefact)

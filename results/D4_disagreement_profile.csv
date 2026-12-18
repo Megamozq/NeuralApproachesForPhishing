@@ -1,0 +1,11 @@
+,MLP-only flags,HGB-only flags,agree-benign,agree-phish
+url_len,37.0,42.0,43.0,58.0
+n_slash_url,2.0,3.0,2.0,3.0
+n_susp_kw_url,0.0,0.0,0.0,0.0
+digit_ratio_url,0.022,0.017,0.0,0.073
+host_len,17.0,15.0,15.0,18.0
+n_dots_host,1.0,1.0,1.0,2.0
+n_params,0.0,0.0,0.0,0.0
+url_entropy,4.104,4.152,4.159,4.299
+n_path_segs,2.0,2.0,2.0,3.0
+host_is_ip,0.0,0.0,0.0,0.0
